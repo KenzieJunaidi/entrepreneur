@@ -44,7 +44,7 @@ export const About = () => {
         <p className="intro">
             We started with a simple question: what if the <span style={{ fontWeight: 700 }}>most satisfying cheese pull</span> met <span style={{ fontWeight: 700 }}>the 
             crunchiest bite</span>? After countless batches, we perfected our <span className="cheese-text">pizza springroll</span>.
-            <br/><br/> Choose your favorite from our 3 signature flavors below!
+            <br/><br/> Choose your favorite from our <span className="cheese-text">3 signature flavors</span> below!
         </p>
 
         <div className="card-container">

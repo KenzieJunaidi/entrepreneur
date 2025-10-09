@@ -27,7 +27,7 @@ export const Hero = () => {
                         Where Pizza Meets the Roll
                     </motion.h2>
                     <motion.p className="description">
-                        Experience both worlds — where the cheesy goodness of Italian pizza meets the crispy crunch of Asian spring rolls. Each bite is a fusion of flavor and texture, made to surprise your taste buds and leave you craving the next roll.
+                        Experience both worlds — where the <span style={{ fontWeight: 700 }}>cheesy goodness</span> of Italian pizza meets the <span style={{ fontWeight: 700 }}>crispy crunch</span> of Asian spring rolls. Each bite is a fusion of flavor and texture, made to surprise your taste buds and leave you craving the next roll.
                     </motion.p>
 
                     <motion.div className="my-buttons" variants={staggerContainer}>

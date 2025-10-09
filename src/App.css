@@ -12,6 +12,7 @@
   --gradient-end: #ee9236;
   --accent: #F6C7A8;
 
+  --card-bg: #fffaf0;
   --form-bg: #fff8e8;
 
   --title: #281d19;
@@ -376,7 +377,7 @@ body {
 
 .cheese-text {
   color: var(--gradient-end);
-  font-weight: bold;
+  font-weight: 700;
 }
 
 .card-container {
@@ -389,7 +390,7 @@ body {
 }
 
 .topping-card {
-  background: white;
+  background-color: var(--card-bg);
   border: 2px solid transparent;
   border-radius: 15px;
   width: 400px;
