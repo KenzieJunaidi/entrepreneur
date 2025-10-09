@@ -12,6 +12,8 @@
   --gradient-end: #ee9236;
   --accent: #F6C7A8;
 
+  --form-bg: #fff8e8;
+
   --title: #281d19;
   --subtitle: #524d43;
 }
@@ -465,7 +467,7 @@ body {
   font-size: 1rem;
   
   transition: all 0.3s ease;
-  background: var(--accent);
+  background: var(--form-bg);
   color: var(--title);
 
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
