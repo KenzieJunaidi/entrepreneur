@@ -19,6 +19,7 @@ export const Hero = () => {
         <motion.section id="hero" className="landing" initial={{opacity: 0}} animate={{opacity: 1}} transition={{duration: 0.8, delay: 0.2}}>
             <div className="landing-container" variants={staggerContainer} initial="initial" animate="animate">
                 <motion.div className="landing-content">
+                    <div className="gradient-background" />
                     <motion.h1 className="main-title">
                         Mozza<span className="gradient-text">Rolla</span>
                     </motion.h1>
@@ -30,17 +31,18 @@ export const Hero = () => {
                     </motion.p>
 
                     <motion.div className="my-buttons" variants={staggerContainer}>
-                        <motion.a href="" target="_blank" className="primary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
-                            <i class="fa-solid fa-envelope"></i> Pre-order Now
+                        <motion.a href="https://wa.me/6287780023121" target="_blank" className="primary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
+                            <i class="fa-brands fa-whatsapp"></i> Pre-order Now
                         </motion.a>
-                        <motion.a href="" className="secondary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
+                        <motion.a href="https://www.instagram.com/mozza.rolla_/" className="secondary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
                             <i class="fa-brands fa-instagram"></i> Follow Us
                         </motion.a>
                     </motion.div>
                 </motion.div>
             
                 <motion.div className="landing-image-container" initial={{opacity: 0, x: 50}} animate={{opacity: 1, x: 0}} transition={{duration: 0.8, delay: 0.4}}>
-                    <img src='/prompt-ai.jpg'></img>
+                    <motion.div className="floating">Crispy Outside, Melt Inside</motion.div>
+                    <img src='/hero-img.jpg'></img>
                 </motion.div>
             </div>
         </motion.section>
