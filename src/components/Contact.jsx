@@ -96,10 +96,10 @@ export const Contact = () => {
                     <motion.input type="text" name="name" placeholder="Your Name. . ." required whileFocus={{scale:1.02}} onChange={handleInputChange}>
 
                     </motion.input>
-                    <motion.input type="email" name="email" placeholder="Your Email. . ." required whileFocus={{scale:1.02}} onChange={handleInputChange}>
+                    <motion.input type="email" name="email" placeholder="Your Email. . ." required autocomplete="off" whileFocus={{scale:1.02}} onChange={handleInputChange}>
 
                     </motion.input>
-                    <motion.textarea name="message" placeholder="Your Message" required whileFocus={{scale:1.02}} onChange={handleInputChange}>
+                    <motion.textarea name="message" placeholder="Your Message" required autocomplete="off" whileFocus={{scale:1.02}} onChange={handleInputChange}>
 
                     </motion.textarea>
                     <motion.button className="submit-button" type="submit" whileHover={{scale:1.05}} whileTap={{scale: 0.95}}>
