@@ -21,17 +21,17 @@ export const About = () => {
     {
         title: "Cheesy Bites",
         desc: "Crispy outside, gooey mozzarella inside. Simple cheesy perfection.",
-        img: "/cheese.jpg",
+        img: "/cheese.png",
     },
     {
         title: "Smokey Roll",
         desc: "Smoky beef & melty cheese wrapped in golden crisp delight.",
-        img: "/smokedbeef.jpg",
+        img: "/smokedbeef.png",
     },
     {
         title: "Sausage Wrap",
         desc: "Savory sausage and gooey cheese tucked inside a perfectly crispy bite.",
-        img: "/sausage.jpg",
+        img: "/sausage.png",
     },
     ];
 
