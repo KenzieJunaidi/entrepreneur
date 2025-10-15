@@ -19,19 +19,19 @@ export const About = () => {
 
     const toppings = [
     {
-        title: "Classic Cheese",
+        title: "Cheesy Bites",
         desc: "Crispy outside, gooey mozzarella inside. Simple cheesy perfection.",
-        img: "/Cheese.png",
+        img: "/cheese.jpg",
     },
     {
-        title: "Smoked Beef",
+        title: "Smokey Roll",
         desc: "Smoky beef & melty cheese wrapped in golden crisp delight.",
-        img: "/Beef.png",
+        img: "/smokedbeef.jpg",
     },
     {
-        title: "Smoked Beef & Sausage",
-        desc: "A bold mix of smoked beef and juicy sausage with extra cheese.",
-        img: "/BeefSausage.png",
+        title: "Sausage Wrap",
+        desc: "Savory sausage and gooey cheese tucked inside a perfectly crispy bite.",
+        img: "/sausage.jpg",
     },
     ];
 
