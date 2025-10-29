@@ -31,8 +31,8 @@ export const Hero = () => {
                     </motion.p>
 
                     <motion.div className="my-buttons" variants={staggerContainer}>
-                        <motion.a href="https://wa.me/6281353795500" target="_blank" className="primary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
-                            <i class="fa-brands fa-whatsapp"></i> Pre-order Now
+                        <motion.a href="https://bit.ly/POMozzarolla" target="_blank" className="primary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
+                            <i class="fa-solid fa-link"></i> Pre-order Now
                         </motion.a>
                         <motion.a href="https://www.instagram.com/mozza.rolla_/" className="secondary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>
                             <i class="fa-brands fa-instagram"></i> Follow Us
